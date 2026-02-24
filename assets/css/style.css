@@ -1,0 +1,110 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #020617;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 600;
+}
+
+.card {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 12px 30px rgba(2,6,23,.08);
+}
+
+.btn-primary {
+    background-color: #0ea5e9;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #0284c7;
+}
+
+.form-control, .form-select {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #cbd5f5;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 .15rem rgba(14,165,233,.25);
+}
+
+.badge-status {
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: .8rem;
+    font-weight: 500;
+}
+
+.badge-attente { background: #f59e0b; color: #fff; }
+.badge-triage { background: #6366f1; color: #fff; }
+.badge-consulte { background: #10b981; color: #fff; }
+
+/* ---------- LAYOUT ---------- */
+body {
+    background-color: #f4f6f9;
+}
+
+.content {
+    padding: 80px 20px 20px 20px;
+    margin-left: 240px;
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(180deg, #0d6efd, #0b5ed7);
+    color: #fff;
+    padding: 15px;
+    z-index: 1000;
+}
+
+.sidebar a {
+    display: block;
+    color: #eaeaea;
+    padding: 10px 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+}
+
+.sidebar-header {
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 991px) {
+    .sidebar {
+        transform: translateX(-100%);
+        transition: 0.3s;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .content {
+        margin-left: 0;
+        padding-top: 90px;
+    }
+}
